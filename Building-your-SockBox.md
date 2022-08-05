@@ -46,4 +46,4 @@ Finally, use plastic spacers and a few screws to attach the webcam on top:
 **Software:**
 When you are done with the assembly, load the Arduino code on the Due from here: https://github.com/LurLab-UCI/ShockBox/tree/main/Arduino and place teh MATLAB code from here: https://github.com/LurLab-UCI/ShockBox/tree/main/MATLAB in your path.
 
-Type `SBox` in the command line and check out our operation wiki page to run your experiments.
+Type `SBox` in the command line and check out our operation wiki (https://github.com/LurLab-UCI/ShockBox/wiki/ShockBox-operation-GUI) page to run your experiments.
