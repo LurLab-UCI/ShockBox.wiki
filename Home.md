@@ -35,13 +35,13 @@ It ended up looking like this outside the box:
 ![](https://github.com/LurLab-UCI/ShockBox/blob/main/Docs/ShockBox_speaker_LEDs_back.jpg)
 
 and like this inside:
-https://github.com/LurLab-UCI/ShockBox/blob/main/Docs/ShockBox_speaker_LEDs_front.jpg
+![](https://github.com/LurLab-UCI/ShockBox/blob/main/Docs/ShockBox_speaker_LEDs_front.jpg)
 
 You can add a PC fan with a switch and 12V power supply to the isolation box:
 ![](https://github.com/LurLab-UCI/ShockBox/blob/main/Docs/ShockBox_fan.jpg)
 
 Finally, use plastic spacers and a few screws to attach the webcam on top:
-https://github.com/LurLab-UCI/ShockBox/blob/main/Docs/ShockBox_camera.jpg
+![](https://github.com/LurLab-UCI/ShockBox/blob/main/Docs/ShockBox_camera.jpg)
 
 **Software:**
 When you are done with the assembly, load the Arduino code on the Due from here: https://github.com/LurLab-UCI/ShockBox/tree/main/Arduino and place teh MATLAB code from here: https://github.com/LurLab-UCI/ShockBox/tree/main/MATLAB in your path.
