@@ -1,10 +1,10 @@
 To build your ShockBox, you will need the following hardware:
 
 _OEM parts from Actimetrics:_
-* 16U MOUSE TEST CAGE
-* MOUSE SHOCK GRID FLOOR
-* PROGRAMMABLE ANIMAL SHOCKER
-* CONTEXTUAL FEAR CONDITIONING ISOLATION CUBICLE
+* 16U TEST CAGE
+* SHOCK GRID FLOOR
+* PROGRAMMABLE SHOCKER
+* ISOLATION CUBICLE
 
 _Off the shelf parts:_
 * 1x Arduino Due
